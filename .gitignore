@@ -1,0 +1,18 @@
+# credentials and local environment
+.env
+credentials*
+.wuyue/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# logs and generated outputs
+*.log
+results/figures/
+scripts/mc_okawa/
+
+# macOS
+.DS_Store
