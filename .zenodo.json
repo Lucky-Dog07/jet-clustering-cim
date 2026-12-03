@@ -1,0 +1,15 @@
+{
+  "title": "Data and analysis code for \"Multijet clustering on 8-bit coherent Ising machines: a fixed-point precision limit of the one-hot QUBO and a penalty-free recursive bisection\"",
+  "upload_type": "dataset",
+  "description": "<p>Code, event samples and raw hardware results for e+e- multijet clustering on 8-bit coherent Ising machines. Includes the penalty-free recursive bisection runner for the WuYue devices (WuYue-QPU-Qboson-1000 and WuYue-QPU-Qboson-550-2), the one-hot QUBO controls, offline analyses (bSB, exact checks, ablations, controlled scans), MG5 + Pythia8 + Delphes (CEPC card) event samples for Z, ZH and ttbar, and the raw per-task results of 1228 hardware tasks.</p>",
+  "creators": [
+    {"name": "Ma, Yufei", "affiliation": "Zhicheng College, Fuzhou University"},
+    {"name": "Zhang, Xinhan", "affiliation": "Zhicheng College, Fuzhou University"},
+    {"name": "Ma, Yunying", "affiliation": "Zhicheng College, Fuzhou University"},
+    {"name": "Yang, Zhenbiao", "affiliation": "Fuzhou University"},
+    {"name": "Liu, Yanhua", "affiliation": "Fuzhou University"}
+  ],
+  "keywords": ["jet clustering", "coherent Ising machine", "QUBO", "Ising model", "fixed-point precision", "recursive bisection", "e+e- collider"],
+  "license": "MIT",
+  "version": "v2.0.0"
+}
