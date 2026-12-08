@@ -16,3 +16,4 @@ scripts/mc_okawa/
 
 # macOS
 .DS_Store
+scripts/mc_topval_*/

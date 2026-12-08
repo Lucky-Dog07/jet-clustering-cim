@@ -11,5 +11,5 @@
   ],
   "keywords": ["jet clustering", "coherent Ising machine", "QUBO", "Ising model", "fixed-point precision", "recursive bisection", "e+e- collider"],
   "license": "MIT",
-  "version": "v2.0.0"
+  "version": "v2.1.0"
 }

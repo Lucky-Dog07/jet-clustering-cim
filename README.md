@@ -56,6 +56,8 @@ time. The raw server response for each task is under `raw_task_results/`.
 | `controlled_scan.py` | controlled N and K scan |
 | `irc_test.py` | soft-emission and collinear-splitting tests |
 | `jet_observables.py` | jet energies, angles and resonance masses |
+| `top_mass_decomp.py` | top/W mass shift from generator level to Delphes, incl. an independent ttbar sample |
+| `time_classical.py` | per-split wall time of the classical steps (distance, encoding, readout, selection) |
 | `hw_summary.py` | hardware efficiencies and device-vs-local statistics |
 | `make_figures_rev.py` | figures from `results/` |
 | `gen_okawa_samples.py` | event generation (needs MG5, Pythia8, Delphes) |
